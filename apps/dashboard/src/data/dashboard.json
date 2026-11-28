@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T16:22:03.349Z",
+  "generated_at": "2026-11-28T15:15:48.752Z",
   "data_mode": "live",
   "project": {
     "id": "proj058a6330",
@@ -7,22 +7,21 @@
     "stores": "App Store · Play Store"
   },
   "period": {
-    "end": "2026-11-27",
-    "start": "2026-10-30",
+    "end": "2026-11-28",
+    "start": "2026-10-31",
     "days": 28,
-    "prior_end": "2026-10-30",
-    "prior_start": "2026-10-02"
+    "prior_end": "2026-10-31",
+    "prior_start": "2026-10-03"
   },
   "kpis": [
     {
       "id": "active_trials",
       "name": "Active Trials",
-      "value": 38,
+      "value": 34,
       "unit": "#",
       "period": "P0D",
       "delta": null,
       "sparkline": [
-        4,
         2,
         6,
         8,
@@ -49,18 +48,18 @@
         5,
         6,
         0,
-        6
+        6,
+        5
       ]
     },
     {
       "id": "active_subscriptions",
       "name": "Active Subscriptions",
-      "value": 2515,
+      "value": 2516,
       "unit": "#",
       "period": "P0D",
       "delta": null,
       "sparkline": [
-        2576,
         2576,
         2571,
         2574,
@@ -87,18 +86,18 @@
         2538,
         2533,
         2530,
-        2522
+        2522,
+        2515
       ]
     },
     {
       "id": "mrr",
       "name": "MRR",
-      "value": 4667.9,
+      "value": 4669.39,
       "unit": "$",
       "period": "P28D",
       "delta": null,
       "sparkline": [
-        4731.08,
         4733.25,
         4719.65,
         4728.1,
@@ -125,18 +124,18 @@
         4684.63,
         4678.12,
         4681.35,
-        4673.48
+        4673.48,
+        4665.59
       ]
     },
     {
       "id": "revenue",
       "name": "Revenue",
-      "value": 4548.64,
+      "value": 4779.83,
       "unit": "$",
       "period": "P28D",
       "delta": null,
       "sparkline": [
-        66.53,
         83.61,
         50.91,
         230.94,
@@ -163,18 +162,18 @@
         197.85,
         72.86,
         243.73,
-        200.79
+        200.79,
+        237.09
       ]
     },
     {
       "id": "new_customers",
       "name": "New Customers",
-      "value": 1595,
+      "value": 1599,
       "unit": "#",
       "period": "P28D",
       "delta": null,
       "sparkline": [
-        1,
         2,
         1,
         6,
@@ -201,13 +200,14 @@
         1,
         2,
         4,
-        2
+        2,
+        3
       ]
     },
     {
       "id": "active_users",
       "name": "Active Users",
-      "value": 16635,
+      "value": 16648,
       "unit": "#",
       "period": "P28D",
       "delta": null,
@@ -216,11 +216,6 @@
   ],
   "series": {
     "revenue": [
-      {
-        "date": "2026-10-30",
-        "value": 66.53,
-        "incomplete": false
-      },
       {
         "date": "2026-10-31",
         "value": 83.61,
@@ -355,14 +350,14 @@
         "date": "2026-11-26",
         "value": 200.79,
         "incomplete": false
+      },
+      {
+        "date": "2026-11-27",
+        "value": 237.09,
+        "incomplete": false
       }
     ],
     "mrr": [
-      {
-        "date": "2026-10-30",
-        "value": 4731.08,
-        "incomplete": false
-      },
       {
         "date": "2026-10-31",
         "value": 4733.25,
@@ -497,14 +492,14 @@
         "date": "2026-11-26",
         "value": 4673.48,
         "incomplete": false
+      },
+      {
+        "date": "2026-11-27",
+        "value": 4665.59,
+        "incomplete": false
       }
     ],
     "actives": [
-      {
-        "date": "2026-10-30",
-        "value": 2576,
-        "incomplete": false
-      },
       {
         "date": "2026-10-31",
         "value": 2576,
@@ -639,14 +634,14 @@
         "date": "2026-11-26",
         "value": 2522,
         "incomplete": false
+      },
+      {
+        "date": "2026-11-27",
+        "value": 2515,
+        "incomplete": false
       }
     ],
     "churn_rate": [
-      {
-        "date": "2026-10-30",
-        "value": 500,
-        "incomplete": false
-      },
       {
         "date": "2026-10-31",
         "value": 300,
@@ -781,21 +776,19 @@
         "date": "2026-11-26",
         "value": 1100,
         "incomplete": false
+      },
+      {
+        "date": "2026-11-27",
+        "value": 1200,
+        "incomplete": false
       }
     ],
     "mrr_movement": [
       {
-        "date": "2026-10-30",
-        "New Actives": 1,
-        "Resubscription Actives": 1,
-        "Voluntary Churned Actives": 5,
-        "Involuntary Churned Actives": 0,
-        "Movement": -3
-      },
-      {
         "date": "2026-10-31",
         "New Actives": 2,
         "Resubscription Actives": 1,
+        "Churned Actives": 3,
         "Voluntary Churned Actives": 3,
         "Involuntary Churned Actives": 0,
         "Movement": 0
@@ -804,6 +797,7 @@
         "date": "2026-11-01",
         "New Actives": 1,
         "Resubscription Actives": 0,
+        "Churned Actives": 6,
         "Voluntary Churned Actives": 5,
         "Involuntary Churned Actives": 1,
         "Movement": -5
@@ -812,6 +806,7 @@
         "date": "2026-11-02",
         "New Actives": 6,
         "Resubscription Actives": 0,
+        "Churned Actives": 3,
         "Voluntary Churned Actives": 3,
         "Involuntary Churned Actives": 0,
         "Movement": 3
@@ -820,6 +815,7 @@
         "date": "2026-11-03",
         "New Actives": 6,
         "Resubscription Actives": 1,
+        "Churned Actives": 7,
         "Voluntary Churned Actives": 7,
         "Involuntary Churned Actives": 0,
         "Movement": 0
@@ -828,6 +824,7 @@
         "date": "2026-11-04",
         "New Actives": 6,
         "Resubscription Actives": 0,
+        "Churned Actives": 3,
         "Voluntary Churned Actives": 3,
         "Involuntary Churned Actives": 0,
         "Movement": 3
@@ -836,6 +833,7 @@
         "date": "2026-11-05",
         "New Actives": 3,
         "Resubscription Actives": 1,
+        "Churned Actives": 10,
         "Voluntary Churned Actives": 10,
         "Involuntary Churned Actives": 0,
         "Movement": -6
@@ -844,6 +842,7 @@
         "date": "2026-11-06",
         "New Actives": 4,
         "Resubscription Actives": 1,
+        "Churned Actives": 4,
         "Voluntary Churned Actives": 3,
         "Involuntary Churned Actives": 1,
         "Movement": 1
@@ -852,6 +851,7 @@
         "date": "2026-11-07",
         "New Actives": 0,
         "Resubscription Actives": 1,
+        "Churned Actives": 5,
         "Voluntary Churned Actives": 3,
         "Involuntary Churned Actives": 2,
         "Movement": -4
@@ -860,6 +860,7 @@
         "date": "2026-11-08",
         "New Actives": 4,
         "Resubscription Actives": 0,
+        "Churned Actives": 11,
         "Voluntary Churned Actives": 10,
         "Involuntary Churned Actives": 1,
         "Movement": -7
@@ -868,6 +869,7 @@
         "date": "2026-11-09",
         "New Actives": 5,
         "Resubscription Actives": 0,
+        "Churned Actives": 6,
         "Voluntary Churned Actives": 6,
         "Involuntary Churned Actives": 0,
         "Movement": -1
@@ -876,6 +878,7 @@
         "date": "2026-11-10",
         "New Actives": 6,
         "Resubscription Actives": 0,
+        "Churned Actives": 10,
         "Voluntary Churned Actives": 9,
         "Involuntary Churned Actives": 1,
         "Movement": -4
@@ -884,6 +887,7 @@
         "date": "2026-11-11",
         "New Actives": 1,
         "Resubscription Actives": 2,
+        "Churned Actives": 4,
         "Voluntary Churned Actives": 5,
         "Involuntary Churned Actives": -1,
         "Movement": -1
@@ -892,6 +896,7 @@
         "date": "2026-11-12",
         "New Actives": 6,
         "Resubscription Actives": 0,
+        "Churned Actives": 3,
         "Voluntary Churned Actives": 4,
         "Involuntary Churned Actives": -1,
         "Movement": 3
@@ -900,6 +905,7 @@
         "date": "2026-11-13",
         "New Actives": 4,
         "Resubscription Actives": 1,
+        "Churned Actives": 4,
         "Voluntary Churned Actives": 4,
         "Involuntary Churned Actives": 0,
         "Movement": 1
@@ -908,6 +914,7 @@
         "date": "2026-11-14",
         "New Actives": 2,
         "Resubscription Actives": 0,
+        "Churned Actives": 2,
         "Voluntary Churned Actives": 2,
         "Involuntary Churned Actives": 0,
         "Movement": 0
@@ -916,6 +923,7 @@
         "date": "2026-11-15",
         "New Actives": 3,
         "Resubscription Actives": 0,
+        "Churned Actives": 6,
         "Voluntary Churned Actives": 5,
         "Involuntary Churned Actives": 1,
         "Movement": -3
@@ -924,6 +932,7 @@
         "date": "2026-11-16",
         "New Actives": 2,
         "Resubscription Actives": 1,
+        "Churned Actives": 7,
         "Voluntary Churned Actives": 6,
         "Involuntary Churned Actives": 1,
         "Movement": -4
@@ -932,6 +941,7 @@
         "date": "2026-11-17",
         "New Actives": 6,
         "Resubscription Actives": 1,
+        "Churned Actives": 4,
         "Voluntary Churned Actives": 4,
         "Involuntary Churned Actives": 0,
         "Movement": 3
@@ -940,6 +950,7 @@
         "date": "2026-11-18",
         "New Actives": 1,
         "Resubscription Actives": 1,
+        "Churned Actives": 4,
         "Voluntary Churned Actives": 4,
         "Involuntary Churned Actives": 0,
         "Movement": -2
@@ -948,6 +959,7 @@
         "date": "2026-11-19",
         "New Actives": 2,
         "Resubscription Actives": 1,
+        "Churned Actives": 7,
         "Voluntary Churned Actives": 7,
         "Involuntary Churned Actives": 0,
         "Movement": -4
@@ -956,6 +968,7 @@
         "date": "2026-11-20",
         "New Actives": 2,
         "Resubscription Actives": 0,
+        "Churned Actives": 6,
         "Voluntary Churned Actives": 5,
         "Involuntary Churned Actives": 1,
         "Movement": -4
@@ -964,6 +977,7 @@
         "date": "2026-11-21",
         "New Actives": 4,
         "Resubscription Actives": 0,
+        "Churned Actives": 6,
         "Voluntary Churned Actives": 6,
         "Involuntary Churned Actives": 0,
         "Movement": -2
@@ -972,6 +986,7 @@
         "date": "2026-11-22",
         "New Actives": 5,
         "Resubscription Actives": 0,
+        "Churned Actives": 8,
         "Voluntary Churned Actives": 8,
         "Involuntary Churned Actives": 0,
         "Movement": -3
@@ -980,6 +995,7 @@
         "date": "2026-11-23",
         "New Actives": 1,
         "Resubscription Actives": 0,
+        "Churned Actives": 3,
         "Voluntary Churned Actives": 3,
         "Involuntary Churned Actives": 0,
         "Movement": -2
@@ -988,6 +1004,7 @@
         "date": "2026-11-24",
         "New Actives": 2,
         "Resubscription Actives": 0,
+        "Churned Actives": 7,
         "Voluntary Churned Actives": 7,
         "Involuntary Churned Actives": 0,
         "Movement": -5
@@ -996,6 +1013,7 @@
         "date": "2026-11-25",
         "New Actives": 4,
         "Resubscription Actives": 1,
+        "Churned Actives": 8,
         "Voluntary Churned Actives": 8,
         "Involuntary Churned Actives": 0,
         "Movement": -3
@@ -1004,18 +1022,22 @@
         "date": "2026-11-26",
         "New Actives": 2,
         "Resubscription Actives": 1,
+        "Churned Actives": 11,
         "Voluntary Churned Actives": 11,
         "Involuntary Churned Actives": 0,
         "Movement": -8
+      },
+      {
+        "date": "2026-11-27",
+        "New Actives": 3,
+        "Resubscription Actives": 2,
+        "Churned Actives": 12,
+        "Voluntary Churned Actives": 12,
+        "Involuntary Churned Actives": 0,
+        "Movement": -7
       }
     ],
     "trials_movement": [
-      {
-        "date": "2026-10-30",
-        "New Trials": 4,
-        "Expired Trials": 3,
-        "Movement": 1
-      },
       {
         "date": "2026-10-31",
         "New Trials": 2,
@@ -1177,22 +1199,28 @@
         "New Trials": 6,
         "Expired Trials": 5,
         "Movement": 1
+      },
+      {
+        "date": "2026-11-27",
+        "New Trials": 5,
+        "Expired Trials": 9,
+        "Movement": -4
       }
     ]
   },
   "subscription_movement": {
     "starting": 0,
-    "ending": 2515,
-    "new": 91,
-    "reactivation": 15,
-    "churned": -156,
-    "movement": 7
+    "ending": 2516,
+    "new": 93,
+    "reactivation": 16,
+    "churned": -170,
+    "movement": 163
   },
   "trial_funnel": {
-    "active_users": 16635,
-    "new_trials_28d": 132,
-    "active_trials": 38,
-    "converted_estimated": 89
+    "active_users": 16648,
+    "new_trials_28d": 133,
+    "active_trials": 34,
+    "converted_estimated": 93
   },
   "incomplete_charts": [
     "revenue",
@@ -1203,8 +1231,8 @@
     "churn"
   ],
   "all_time": {
-    "revenue": 4561.83,
-    "transactions": 396,
-    "earliest_date": "2026-10-30"
+    "revenue": 4787.19,
+    "transactions": 406,
+    "earliest_date": "2026-10-31"
   }
 }
