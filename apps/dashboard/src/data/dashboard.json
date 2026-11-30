@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:17:42.658Z",
+  "generated_at": "2026-11-30T18:44:14.583Z",
   "data_mode": "live",
   "project": {
     "id": "proj058a6330",
@@ -7,22 +7,21 @@
     "stores": "App Store · Play Store"
   },
   "period": {
-    "end": "2026-11-29",
-    "start": "2026-11-01",
+    "end": "2026-11-30",
+    "start": "2026-11-02",
     "days": 28,
-    "prior_end": "2026-11-01",
-    "prior_start": "2026-10-04"
+    "prior_end": "2026-11-02",
+    "prior_start": "2026-10-05"
   },
   "kpis": [
     {
       "id": "active_trials",
       "name": "Active Trials",
-      "value": 35,
+      "value": 31,
       "unit": "#",
       "period": "P0D",
       "delta": null,
       "sparkline": [
-        6,
         8,
         4,
         4,
@@ -49,18 +48,18 @@
         0,
         6,
         5,
-        6
+        6,
+        5
       ]
     },
     {
       "id": "active_subscriptions",
       "name": "Active Subscriptions",
-      "value": 2493,
+      "value": 2495,
       "unit": "#",
       "period": "P0D",
       "delta": null,
       "sparkline": [
-        2571,
         2574,
         2574,
         2577,
@@ -87,18 +86,18 @@
         2530,
         2522,
         2515,
-        2506
+        2506,
+        2496
       ]
     },
     {
       "id": "mrr",
       "name": "MRR",
-      "value": 4650.3,
+      "value": 4660.85,
       "unit": "$",
       "period": "P28D",
       "delta": null,
       "sparkline": [
-        4718.37,
         4726.82,
         4730.31,
         4740.13,
@@ -125,18 +124,18 @@
         4680.07,
         4672.2,
         4664.31,
-        4657.55
+        4657.55,
+        4656.87
       ]
     },
     {
       "id": "revenue",
       "name": "Revenue",
-      "value": 4791.05,
+      "value": 4805.94,
       "unit": "$",
       "period": "P28D",
       "delta": null,
       "sparkline": [
-        50.91,
         230.94,
         303.84,
         221.06,
@@ -163,18 +162,18 @@
         243.73,
         200.79,
         237.09,
-        191.07
+        191.07,
+        198.13
       ]
     },
     {
       "id": "new_customers",
       "name": "New Customers",
-      "value": 1598,
+      "value": 1593,
       "unit": "#",
       "period": "P28D",
       "delta": null,
       "sparkline": [
-        1,
         6,
         6,
         6,
@@ -201,13 +200,14 @@
         4,
         2,
         3,
-        7
+        7,
+        5
       ]
     },
     {
       "id": "active_users",
       "name": "Active Users",
-      "value": 16664,
+      "value": 16674,
       "unit": "#",
       "period": "P28D",
       "delta": null,
@@ -216,11 +216,6 @@
   ],
   "series": {
     "revenue": [
-      {
-        "date": "2026-11-01",
-        "value": 50.91,
-        "incomplete": false
-      },
       {
         "date": "2026-11-02",
         "value": 230.94,
@@ -355,14 +350,14 @@
         "date": "2026-11-28",
         "value": 191.07,
         "incomplete": false
+      },
+      {
+        "date": "2026-11-29",
+        "value": 198.13,
+        "incomplete": false
       }
     ],
     "mrr": [
-      {
-        "date": "2026-11-01",
-        "value": 4718.37,
-        "incomplete": false
-      },
       {
         "date": "2026-11-02",
         "value": 4726.82,
@@ -497,14 +492,14 @@
         "date": "2026-11-28",
         "value": 4657.55,
         "incomplete": false
+      },
+      {
+        "date": "2026-11-29",
+        "value": 4656.87,
+        "incomplete": false
       }
     ],
     "actives": [
-      {
-        "date": "2026-11-01",
-        "value": 2571,
-        "incomplete": false
-      },
       {
         "date": "2026-11-02",
         "value": 2574,
@@ -639,14 +634,14 @@
         "date": "2026-11-28",
         "value": 2506,
         "incomplete": false
+      },
+      {
+        "date": "2026-11-29",
+        "value": 2496,
+        "incomplete": false
       }
     ],
     "churn_rate": [
-      {
-        "date": "2026-11-01",
-        "value": 500,
-        "incomplete": false
-      },
       {
         "date": "2026-11-02",
         "value": 300,
@@ -781,18 +776,14 @@
         "date": "2026-11-28",
         "value": 1700,
         "incomplete": false
+      },
+      {
+        "date": "2026-11-29",
+        "value": 1600,
+        "incomplete": false
       }
     ],
     "mrr_movement": [
-      {
-        "date": "2026-11-01",
-        "New Actives": 1,
-        "Resubscription Actives": 0,
-        "Churned Actives": 6,
-        "Voluntary Churned Actives": 5,
-        "Involuntary Churned Actives": 1,
-        "Movement": -5
-      },
       {
         "date": "2026-11-02",
         "New Actives": 6,
@@ -1035,15 +1026,18 @@
         "Voluntary Churned Actives": 17,
         "Involuntary Churned Actives": -1,
         "Movement": -9
+      },
+      {
+        "date": "2026-11-29",
+        "New Actives": 5,
+        "Resubscription Actives": 0,
+        "Churned Actives": 15,
+        "Voluntary Churned Actives": 15,
+        "Involuntary Churned Actives": 0,
+        "Movement": -10
       }
     ],
     "trials_movement": [
-      {
-        "date": "2026-11-01",
-        "New Trials": 6,
-        "Expired Trials": 7,
-        "Movement": -1
-      },
       {
         "date": "2026-11-02",
         "New Trials": 8,
@@ -1205,21 +1199,27 @@
         "New Trials": 6,
         "Expired Trials": 7,
         "Movement": -1
+      },
+      {
+        "date": "2026-11-29",
+        "New Trials": 5,
+        "Expired Trials": 7,
+        "Movement": -2
       }
     ]
   },
   "subscription_movement": {
     "starting": 0,
-    "ending": 2493,
-    "new": 98,
+    "ending": 2495,
+    "new": 102,
     "reactivation": 15,
-    "churned": -183,
-    "movement": 177
+    "churned": -192,
+    "movement": 187
   },
   "trial_funnel": {
-    "active_users": 16664,
-    "new_trials_28d": 137,
-    "active_trials": 35,
+    "active_users": 16674,
+    "new_trials_28d": 136,
+    "active_trials": 31,
     "converted_estimated": 96
   },
   "incomplete_charts": [
@@ -1231,8 +1231,8 @@
     "churn"
   ],
   "all_time": {
-    "revenue": 4811.68,
-    "transactions": 413,
-    "earliest_date": "2026-11-01"
+    "revenue": 5001.31,
+    "transactions": 424,
+    "earliest_date": "2026-11-02"
   }
 }

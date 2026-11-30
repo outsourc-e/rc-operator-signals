@@ -1,20 +1,20 @@
 # RevenueCat Operator Brief — Dark Noise
 
-> Period: 2026-11-01 → 2026-11-29
-> Generated: 2026-11-29T15:17:42.635Z
+> Period: 2026-11-02 → 2026-11-30
+> Generated: 2026-11-30T18:44:14.560Z
 
-Dark Noise operator brief — 28d: MRR $4,650.3, revenue $4,791.05. Top signal: New customers are 64% of active subs in 28d. Next: audit what changed 3-4 weeks ago, since that is where the current trends were seeded.
+Dark Noise operator brief — 28d: MRR $4,660.85, revenue $4,805.94. Top signal: New customers are 64% of active subs in 28d. Next: audit what changed 3-4 weeks ago, since that is where the current trends were seeded.
 
 ## KPI snapshot
-- **Active Trials**: 35
-- **Active Subscriptions**: 2,493
-- **MRR**: $4,650.3
-- **Revenue**: $4,791.05
-- **New Customers**: 1,598
-- **Active Users**: 16,664
+- **Active Trials**: 31
+- **Active Subscriptions**: 2,495
+- **MRR**: $4,660.85
+- **Revenue**: $4,805.94
+- **New Customers**: 1,593
+- **Active Users**: 16,674
 
 ## Fired signals
-- **New customers are 64% of active subs in 28d**: 1,598 new customers arrived against a paid base of 2,493. Growth is healthy, but conversion to paying may still be leaving money on the table.
+- **New customers are 64% of active subs in 28d**: 1,593 new customers arrived against a paid base of 2,495. Growth is healthy, but conversion to paying may still be leaving money on the table.
 - **6 chart(s) have incomplete current-period data**: Charts with incomplete recent values: Revenue, MRR, Active Subscriptions, Active Subscriptions Movement, Active Trials Movement, Churn. The latest bucket is provisional.
 
 ## Caveats
