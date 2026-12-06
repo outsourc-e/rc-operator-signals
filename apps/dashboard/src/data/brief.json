@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T15:22:20.502Z",
+  "generated_at": "2026-12-06T15:25:50.916Z",
   "project_name": "Dark Noise",
   "period": {
-    "start": "2026-11-07",
-    "end": "2026-12-05"
+    "start": "2026-11-08",
+    "end": "2026-12-06"
   },
   "snapshot": [
     {
@@ -15,7 +15,7 @@
       "object": "overview_metric",
       "period": "P0D",
       "unit": "#",
-      "value": 29
+      "value": 28
     },
     {
       "description": "In total",
@@ -26,7 +26,7 @@
       "object": "overview_metric",
       "period": "P0D",
       "unit": "#",
-      "value": 2486
+      "value": 2488
     },
     {
       "description": "Monthly Recurring Revenue",
@@ -37,7 +37,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "$",
-      "value": 4651.6032
+      "value": 4654.6946
     },
     {
       "description": "Last 28 days",
@@ -48,7 +48,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "$",
-      "value": 4877.03
+      "value": 4971.51
     },
     {
       "description": "Last 28 days",
@@ -59,7 +59,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "#",
-      "value": 1614
+      "value": 1603
     },
     {
       "description": "Last 28 days",
@@ -70,25 +70,46 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "#",
-      "value": 17660
+      "value": 17617
     }
   ],
   "signals": [
     {
+      "id": "revenue_mrr_divergence",
+      "severity": "info",
+      "kind": "interpretation",
+      "title": "Revenue exceeds MRR by 6.8%",
+      "detail": "28-day revenue ($4,971.51) is higher than MRR ($4,654.695). That usually means one-time purchases or annual upfront recognition are inflating cash above the recurring base.",
+      "evidence": [
+        {
+          "metric": "revenue",
+          "value": 4971.51,
+          "period": "P28D"
+        },
+        {
+          "metric": "mrr",
+          "value": 4654.6946,
+          "period": "P28D"
+        }
+      ],
+      "caveat": "Compare the gap across multiple periods before making a pricing call.",
+      "followup": "Segment Revenue by product or store to identify the non-recurring contributor."
+    },
+    {
       "id": "acquisition_outpacing_monetization",
       "severity": "info",
       "kind": "question",
-      "title": "New customers are 65% of active subs in 28d",
-      "detail": "1,614 new customers arrived against a paid base of 2,486. Growth is healthy, but conversion to paying may still be leaving money on the table.",
+      "title": "New customers are 64% of active subs in 28d",
+      "detail": "1,603 new customers arrived against a paid base of 2,488. Growth is healthy, but conversion to paying may still be leaving money on the table.",
       "evidence": [
         {
           "metric": "new_customers",
-          "value": 1614,
+          "value": 1603,
           "period": "28d"
         },
         {
           "metric": "active_subscriptions",
-          "value": 2486
+          "value": 2488
         }
       ],
       "followup": "Check Conversion to Paying for the same window."
@@ -100,17 +121,17 @@
       "id": "acquisition_outpacing_monetization",
       "severity": "info",
       "kind": "question",
-      "title": "New customers are 65% of active subs in 28d",
-      "detail": "1,614 new customers arrived against a paid base of 2,486. Growth is healthy, but conversion to paying may still be leaving money on the table.",
+      "title": "New customers are 64% of active subs in 28d",
+      "detail": "1,603 new customers arrived against a paid base of 2,488. Growth is healthy, but conversion to paying may still be leaving money on the table.",
       "evidence": [
         {
           "metric": "new_customers",
-          "value": 1614,
+          "value": 1603,
           "period": "28d"
         },
         {
           "metric": "active_subscriptions",
-          "value": 2486
+          "value": 2488
         }
       ],
       "followup": "Check Conversion to Paying for the same window."
