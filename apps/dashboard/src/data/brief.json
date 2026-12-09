@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T17:53:39.371Z",
+  "generated_at": "2026-12-09T20:14:54.649Z",
   "project_name": "Dark Noise",
   "period": {
-    "start": "2026-11-10",
-    "end": "2026-12-08"
+    "start": "2026-11-11",
+    "end": "2026-12-09"
   },
   "snapshot": [
     {
@@ -15,7 +15,7 @@
       "object": "overview_metric",
       "period": "P0D",
       "unit": "#",
-      "value": 30
+      "value": 34
     },
     {
       "description": "In total",
@@ -26,7 +26,7 @@
       "object": "overview_metric",
       "period": "P0D",
       "unit": "#",
-      "value": 2494
+      "value": 2493
     },
     {
       "description": "Monthly Recurring Revenue",
@@ -37,7 +37,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "$",
-      "value": 4667.3932
+      "value": 4662.9789
     },
     {
       "description": "Last 28 days",
@@ -48,7 +48,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "$",
-      "value": 4980.63
+      "value": 4826.1104
     },
     {
       "description": "Last 28 days",
@@ -59,7 +59,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "#",
-      "value": 1596
+      "value": 1598
     },
     {
       "description": "Last 28 days",
@@ -70,46 +70,25 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "#",
-      "value": 17587
+      "value": 17561
     }
   ],
   "signals": [
-    {
-      "id": "revenue_mrr_divergence",
-      "severity": "info",
-      "kind": "interpretation",
-      "title": "Revenue exceeds MRR by 6.7%",
-      "detail": "28-day revenue ($4,980.63) is higher than MRR ($4,667.393). That usually means one-time purchases or annual upfront recognition are inflating cash above the recurring base.",
-      "evidence": [
-        {
-          "metric": "revenue",
-          "value": 4980.63,
-          "period": "P28D"
-        },
-        {
-          "metric": "mrr",
-          "value": 4667.3932,
-          "period": "P28D"
-        }
-      ],
-      "caveat": "Compare the gap across multiple periods before making a pricing call.",
-      "followup": "Segment Revenue by product or store to identify the non-recurring contributor."
-    },
     {
       "id": "acquisition_outpacing_monetization",
       "severity": "info",
       "kind": "question",
       "title": "New customers are 64% of active subs in 28d",
-      "detail": "1,596 new customers arrived against a paid base of 2,494. Growth is healthy, but conversion to paying may still be leaving money on the table.",
+      "detail": "1,598 new customers arrived against a paid base of 2,493. Growth is healthy, but conversion to paying may still be leaving money on the table.",
       "evidence": [
         {
           "metric": "new_customers",
-          "value": 1596,
+          "value": 1598,
           "period": "28d"
         },
         {
           "metric": "active_subscriptions",
-          "value": 2494
+          "value": 2493
         }
       ],
       "followup": "Check Conversion to Paying for the same window."
@@ -122,16 +101,16 @@
       "severity": "info",
       "kind": "question",
       "title": "New customers are 64% of active subs in 28d",
-      "detail": "1,596 new customers arrived against a paid base of 2,494. Growth is healthy, but conversion to paying may still be leaving money on the table.",
+      "detail": "1,598 new customers arrived against a paid base of 2,493. Growth is healthy, but conversion to paying may still be leaving money on the table.",
       "evidence": [
         {
           "metric": "new_customers",
-          "value": 1596,
+          "value": 1598,
           "period": "28d"
         },
         {
           "metric": "active_subscriptions",
-          "value": 2494
+          "value": 2493
         }
       ],
       "followup": "Check Conversion to Paying for the same window."
