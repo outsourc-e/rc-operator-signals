@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T20:14:54.649Z",
+  "generated_at": "2026-12-10T22:10:43.441Z",
   "project_name": "Dark Noise",
   "period": {
-    "start": "2026-11-11",
-    "end": "2026-12-09"
+    "start": "2026-11-12",
+    "end": "2026-12-10"
   },
   "snapshot": [
     {
@@ -15,7 +15,7 @@
       "object": "overview_metric",
       "period": "P0D",
       "unit": "#",
-      "value": 34
+      "value": 36
     },
     {
       "description": "In total",
@@ -26,7 +26,7 @@
       "object": "overview_metric",
       "period": "P0D",
       "unit": "#",
-      "value": 2493
+      "value": 2490
     },
     {
       "description": "Monthly Recurring Revenue",
@@ -37,7 +37,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "$",
-      "value": 4662.9789
+      "value": 4658.6553
     },
     {
       "description": "Last 28 days",
@@ -48,7 +48,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "$",
-      "value": 4826.1104
+      "value": 4786.4104
     },
     {
       "description": "Last 28 days",
@@ -59,7 +59,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "#",
-      "value": 1598
+      "value": 1583
     },
     {
       "description": "Last 28 days",
@@ -70,7 +70,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "#",
-      "value": 17561
+      "value": 17451
     }
   ],
   "signals": [
@@ -79,16 +79,16 @@
       "severity": "info",
       "kind": "question",
       "title": "New customers are 64% of active subs in 28d",
-      "detail": "1,598 new customers arrived against a paid base of 2,493. Growth is healthy, but conversion to paying may still be leaving money on the table.",
+      "detail": "1,583 new customers arrived against a paid base of 2,490. Growth is healthy, but conversion to paying may still be leaving money on the table.",
       "evidence": [
         {
           "metric": "new_customers",
-          "value": 1598,
+          "value": 1583,
           "period": "28d"
         },
         {
           "metric": "active_subscriptions",
-          "value": 2493
+          "value": 2490
         }
       ],
       "followup": "Check Conversion to Paying for the same window."
@@ -101,16 +101,16 @@
       "severity": "info",
       "kind": "question",
       "title": "New customers are 64% of active subs in 28d",
-      "detail": "1,598 new customers arrived against a paid base of 2,493. Growth is healthy, but conversion to paying may still be leaving money on the table.",
+      "detail": "1,583 new customers arrived against a paid base of 2,490. Growth is healthy, but conversion to paying may still be leaving money on the table.",
       "evidence": [
         {
           "metric": "new_customers",
-          "value": 1598,
+          "value": 1583,
           "period": "28d"
         },
         {
           "metric": "active_subscriptions",
-          "value": 2493
+          "value": 2490
         }
       ],
       "followup": "Check Conversion to Paying for the same window."
