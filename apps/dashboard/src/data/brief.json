@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T23:02:24.157Z",
+  "generated_at": "2026-12-12T21:47:59.290Z",
   "project_name": "Dark Noise",
   "period": {
-    "start": "2026-11-13",
-    "end": "2026-12-11"
+    "start": "2026-11-14",
+    "end": "2026-12-12"
   },
   "snapshot": [
     {
@@ -15,7 +15,7 @@
       "object": "overview_metric",
       "period": "P0D",
       "unit": "#",
-      "value": 35
+      "value": 33
     },
     {
       "description": "In total",
@@ -37,7 +37,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "$",
-      "value": 4659.2171
+      "value": 4658.5371
     },
     {
       "description": "Last 28 days",
@@ -48,7 +48,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "$",
-      "value": 4731.7404
+      "value": 4618.2204
     },
     {
       "description": "Last 28 days",
@@ -59,7 +59,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "#",
-      "value": 1574
+      "value": 1557
     },
     {
       "description": "Last 28 days",
@@ -79,11 +79,11 @@
       "severity": "info",
       "kind": "question",
       "title": "New customers are 63% of active subs in 28d",
-      "detail": "1,574 new customers arrived against a paid base of 2,490. Growth is healthy, but conversion to paying may still be leaving money on the table.",
+      "detail": "1,557 new customers arrived against a paid base of 2,490. Growth is healthy, but conversion to paying may still be leaving money on the table.",
       "evidence": [
         {
           "metric": "new_customers",
-          "value": 1574,
+          "value": 1557,
           "period": "28d"
         },
         {
@@ -101,11 +101,11 @@
       "severity": "info",
       "kind": "question",
       "title": "New customers are 63% of active subs in 28d",
-      "detail": "1,574 new customers arrived against a paid base of 2,490. Growth is healthy, but conversion to paying may still be leaving money on the table.",
+      "detail": "1,557 new customers arrived against a paid base of 2,490. Growth is healthy, but conversion to paying may still be leaving money on the table.",
       "evidence": [
         {
           "metric": "new_customers",
-          "value": 1574,
+          "value": 1557,
           "period": "28d"
         },
         {
