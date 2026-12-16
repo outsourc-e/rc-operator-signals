@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T02:02:59.469Z",
+  "generated_at": "2026-12-16T16:52:56.635Z",
   "data_mode": "live",
   "project": {
     "id": "proj058a6330",
@@ -131,7 +131,7 @@
     {
       "id": "revenue",
       "name": "Revenue",
-      "value": 4504.8204,
+      "value": 4600.7704,
       "unit": "$",
       "period": "P28D",
       "delta": null,
@@ -169,7 +169,7 @@
     {
       "id": "new_customers",
       "name": "New Customers",
-      "value": 1471,
+      "value": 1501,
       "unit": "#",
       "period": "P28D",
       "delta": null,
@@ -207,7 +207,7 @@
     {
       "id": "active_users",
       "name": "Active Users",
-      "value": 17098,
+      "value": 16612,
       "unit": "#",
       "period": "P28D",
       "delta": null,
@@ -1217,7 +1217,7 @@
     "movement": 177
   },
   "trial_funnel": {
-    "active_users": 17098,
+    "active_users": 16612,
     "new_trials_28d": 134,
     "active_trials": 24,
     "converted_estimated": 87
@@ -1231,8 +1231,8 @@
     "churn"
   ],
   "all_time": {
-    "revenue": 4504.82,
-    "transactions": 408,
+    "revenue": 4600.77,
+    "transactions": 413,
     "earliest_date": "2026-11-18"
   }
 }
