@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T16:52:56.617Z",
+  "generated_at": "2026-12-17T12:38:54.145Z",
   "project_name": "Dark Noise",
   "period": {
-    "start": "2026-11-18",
-    "end": "2026-12-16"
+    "start": "2026-11-19",
+    "end": "2026-12-17"
   },
   "snapshot": [
     {
@@ -15,7 +15,7 @@
       "object": "overview_metric",
       "period": "P0D",
       "unit": "#",
-      "value": 24
+      "value": 27
     },
     {
       "description": "In total",
@@ -26,7 +26,7 @@
       "object": "overview_metric",
       "period": "P0D",
       "unit": "#",
-      "value": 2483
+      "value": 2482
     },
     {
       "description": "Monthly Recurring Revenue",
@@ -37,7 +37,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "$",
-      "value": 4642.0496
+      "value": 4639.3223
     },
     {
       "description": "Last 28 days",
@@ -48,7 +48,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "$",
-      "value": 4600.7704
+      "value": 4566.9304
     },
     {
       "description": "Last 28 days",
@@ -59,7 +59,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "#",
-      "value": 1501
+      "value": 1483
     },
     {
       "description": "Last 28 days",
@@ -70,7 +70,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "#",
-      "value": 16612
+      "value": 16528
     }
   ],
   "signals": [
@@ -79,16 +79,16 @@
       "severity": "info",
       "kind": "question",
       "title": "New customers are 60% of active subs in 28d",
-      "detail": "1,501 new customers arrived against a paid base of 2,483. Growth is healthy, but conversion to paying may still be leaving money on the table.",
+      "detail": "1,483 new customers arrived against a paid base of 2,482. Growth is healthy, but conversion to paying may still be leaving money on the table.",
       "evidence": [
         {
           "metric": "new_customers",
-          "value": 1501,
+          "value": 1483,
           "period": "28d"
         },
         {
           "metric": "active_subscriptions",
-          "value": 2483
+          "value": 2482
         }
       ],
       "followup": "Check Conversion to Paying for the same window."
@@ -97,38 +97,20 @@
   "contradictions": [],
   "watchlist": [
     {
-      "id": "trial_funnel_thin",
-      "severity": "warning",
-      "kind": "caution",
-      "title": "Active trial pool is thin (0.97% of active subs)",
-      "detail": "Only 24 active trials against 2,483 active subscriptions. That weakens the near-term paid pipeline.",
-      "evidence": [
-        {
-          "metric": "active_trials",
-          "value": 24
-        },
-        {
-          "metric": "active_subscriptions",
-          "value": 2483
-        }
-      ],
-      "followup": "Pull the New Trials chart over the last 28 days to confirm the slowdown source."
-    },
-    {
       "id": "acquisition_outpacing_monetization",
       "severity": "info",
       "kind": "question",
       "title": "New customers are 60% of active subs in 28d",
-      "detail": "1,501 new customers arrived against a paid base of 2,483. Growth is healthy, but conversion to paying may still be leaving money on the table.",
+      "detail": "1,483 new customers arrived against a paid base of 2,482. Growth is healthy, but conversion to paying may still be leaving money on the table.",
       "evidence": [
         {
           "metric": "new_customers",
-          "value": 1501,
+          "value": 1483,
           "period": "28d"
         },
         {
           "metric": "active_subscriptions",
-          "value": 2483
+          "value": 2482
         }
       ],
       "followup": "Check Conversion to Paying for the same window."
