@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T11:41:15.097Z",
+  "generated_at": "2026-12-20T11:49:20.525Z",
   "project_name": "Dark Noise",
   "period": {
-    "start": "2026-11-21",
-    "end": "2026-12-19"
+    "start": "2026-11-22",
+    "end": "2026-12-20"
   },
   "snapshot": [
     {
@@ -15,7 +15,7 @@
       "object": "overview_metric",
       "period": "P0D",
       "unit": "#",
-      "value": 28
+      "value": 35
     },
     {
       "description": "In total",
@@ -26,7 +26,7 @@
       "object": "overview_metric",
       "period": "P0D",
       "unit": "#",
-      "value": 2472
+      "value": 2468
     },
     {
       "description": "Monthly Recurring Revenue",
@@ -37,7 +37,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "$",
-      "value": 4622.9778
+      "value": 4615.8141
     },
     {
       "description": "Last 28 days",
@@ -48,7 +48,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "$",
-      "value": 4355.8004
+      "value": 4289.8104
     },
     {
       "description": "Last 28 days",
@@ -59,7 +59,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "#",
-      "value": 1440
+      "value": 1434
     },
     {
       "description": "Last 28 days",
@@ -70,7 +70,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "#",
-      "value": 16531
+      "value": 16538
     }
   ],
   "signals": [
@@ -78,17 +78,17 @@
       "id": "revenue_mrr_divergence",
       "severity": "info",
       "kind": "interpretation",
-      "title": "MRR exceeds Revenue by 5.8%",
-      "detail": "MRR ($4,622.978) exceeds 28-day revenue ($4,355.8). Refunds, churn, or collection timing may be depressing cash below the run-rate.",
+      "title": "MRR exceeds Revenue by 7.1%",
+      "detail": "MRR ($4,615.814) exceeds 28-day revenue ($4,289.81). Refunds, churn, or collection timing may be depressing cash below the run-rate.",
       "evidence": [
         {
           "metric": "revenue",
-          "value": 4355.8004,
+          "value": 4289.8104,
           "period": "P28D"
         },
         {
           "metric": "mrr",
-          "value": 4622.9778,
+          "value": 4615.8141,
           "period": "P28D"
         }
       ],
@@ -100,16 +100,16 @@
       "severity": "info",
       "kind": "question",
       "title": "New customers are 58% of active subs in 28d",
-      "detail": "1,440 new customers arrived against a paid base of 2,472. Growth is healthy, but conversion to paying may still be leaving money on the table.",
+      "detail": "1,434 new customers arrived against a paid base of 2,468. Growth is healthy, but conversion to paying may still be leaving money on the table.",
       "evidence": [
         {
           "metric": "new_customers",
-          "value": 1440,
+          "value": 1434,
           "period": "28d"
         },
         {
           "metric": "active_subscriptions",
-          "value": 2472
+          "value": 2468
         }
       ],
       "followup": "Check Conversion to Paying for the same window."
@@ -122,16 +122,16 @@
       "severity": "info",
       "kind": "question",
       "title": "New customers are 58% of active subs in 28d",
-      "detail": "1,440 new customers arrived against a paid base of 2,472. Growth is healthy, but conversion to paying may still be leaving money on the table.",
+      "detail": "1,434 new customers arrived against a paid base of 2,468. Growth is healthy, but conversion to paying may still be leaving money on the table.",
       "evidence": [
         {
           "metric": "new_customers",
-          "value": 1440,
+          "value": 1434,
           "period": "28d"
         },
         {
           "metric": "active_subscriptions",
-          "value": 2472
+          "value": 2468
         }
       ],
       "followup": "Check Conversion to Paying for the same window."
