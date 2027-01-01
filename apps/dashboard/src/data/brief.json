@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T14:04:39.702Z",
+  "generated_at": "2027-01-01T14:43:54.942Z",
   "project_name": "Dark Noise",
   "period": {
-    "start": "2026-12-03",
-    "end": "2026-12-31"
+    "start": "2026-12-04",
+    "end": "2027-01-01"
   },
   "snapshot": [
     {
@@ -15,7 +15,7 @@
       "object": "overview_metric",
       "period": "P0D",
       "unit": "#",
-      "value": 40
+      "value": 41
     },
     {
       "description": "In total",
@@ -26,7 +26,7 @@
       "object": "overview_metric",
       "period": "P0D",
       "unit": "#",
-      "value": 2457
+      "value": 2454
     },
     {
       "description": "Monthly Recurring Revenue",
@@ -37,7 +37,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "$",
-      "value": 4586.172
+      "value": 4583.6752
     },
     {
       "description": "Last 28 days",
@@ -48,7 +48,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "$",
-      "value": 4133.8504
+      "value": 4039.6204
     },
     {
       "description": "Last 28 days",
@@ -59,7 +59,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "#",
-      "value": 1339
+      "value": 1346
     },
     {
       "description": "Last 28 days",
@@ -70,7 +70,7 @@
       "object": "overview_metric",
       "period": "P28D",
       "unit": "#",
-      "value": 16672
+      "value": 16735
     }
   ],
   "signals": [
@@ -78,17 +78,17 @@
       "id": "revenue_mrr_divergence",
       "severity": "info",
       "kind": "interpretation",
-      "title": "MRR exceeds Revenue by 9.9%",
-      "detail": "MRR ($4,586.172) exceeds 28-day revenue ($4,133.85). Refunds, churn, or collection timing may be depressing cash below the run-rate.",
+      "title": "MRR exceeds Revenue by 11.9%",
+      "detail": "MRR ($4,583.675) exceeds 28-day revenue ($4,039.62). Refunds, churn, or collection timing may be depressing cash below the run-rate.",
       "evidence": [
         {
           "metric": "revenue",
-          "value": 4133.8504,
+          "value": 4039.6204,
           "period": "P28D"
         },
         {
           "metric": "mrr",
-          "value": 4586.172,
+          "value": 4583.6752,
           "period": "P28D"
         }
       ],
@@ -99,17 +99,17 @@
       "id": "acquisition_outpacing_monetization",
       "severity": "info",
       "kind": "question",
-      "title": "New customers are 54% of active subs in 28d",
-      "detail": "1,339 new customers arrived against a paid base of 2,457. Growth is healthy, but conversion to paying may still be leaving money on the table.",
+      "title": "New customers are 55% of active subs in 28d",
+      "detail": "1,346 new customers arrived against a paid base of 2,454. Growth is healthy, but conversion to paying may still be leaving money on the table.",
       "evidence": [
         {
           "metric": "new_customers",
-          "value": 1339,
+          "value": 1346,
           "period": "28d"
         },
         {
           "metric": "active_subscriptions",
-          "value": 2457
+          "value": 2454
         }
       ],
       "followup": "Check Conversion to Paying for the same window."
@@ -121,17 +121,17 @@
       "id": "acquisition_outpacing_monetization",
       "severity": "info",
       "kind": "question",
-      "title": "New customers are 54% of active subs in 28d",
-      "detail": "1,339 new customers arrived against a paid base of 2,457. Growth is healthy, but conversion to paying may still be leaving money on the table.",
+      "title": "New customers are 55% of active subs in 28d",
+      "detail": "1,346 new customers arrived against a paid base of 2,454. Growth is healthy, but conversion to paying may still be leaving money on the table.",
       "evidence": [
         {
           "metric": "new_customers",
-          "value": 1339,
+          "value": 1346,
           "period": "28d"
         },
         {
           "metric": "active_subscriptions",
-          "value": 2457
+          "value": 2454
         }
       ],
       "followup": "Check Conversion to Paying for the same window."
